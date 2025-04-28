@@ -1,5 +1,3 @@
-## ICONA Manager CLI - alpha support
-
 Please note that ICONA integration is in very alpha stage.
 
 To use ICONA integration you need to get the secret token by following [this guide](https://github.com/madchicken/comelit-client/wiki/Get-your-user-token-for-ICONA-communication).

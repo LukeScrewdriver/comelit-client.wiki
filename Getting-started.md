@@ -1,9 +1,3 @@
-# Supported devices
- - [Comelit HUB](https://pro.comelitgroup.com/product/20003150)
- - [Wi-Fi door entry monitor  6741W](https://pro.comelitgroup.com/en-gb/product/6741w)
-
-
-
 # Install dependencies
 
 Before you start you must have [NodeJs and npm](https://nodejs.org/en/download) installed on your PC.

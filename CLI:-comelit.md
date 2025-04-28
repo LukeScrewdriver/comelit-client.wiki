@@ -1,3 +1,9 @@
+# Get token
+
+**WARNING:** ICONA CLI only works with [the Comelit HUB](https://pro.comelitgroup.com/product/20003150). Serial Bridge is not supported.
+
+
+
 ## Comelit HUB
 
 This is a CLI to interact with the new HUB. This model uses MQTT to update status on external systems.
